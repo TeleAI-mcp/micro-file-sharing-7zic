@@ -1,2 +1,3 @@
-# micro-file-sharing-7zic
-Automated issue comment bot repository
+# Micro File Sharing 7Zic
+
+Automated issue comment bot repository.
